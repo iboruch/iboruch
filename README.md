@@ -12,6 +12,12 @@ Founder of <a href="https://scriptiway.com/en">Scriptiway</a> · Biała Podlaska
 
 I build web and mobile products with TypeScript and own them end to end: problem, design, implementation across web, mobile and backend, release and monitoring. 5+ years in production SaaS. I work AI-native: agents implement and review every change, and I keep the architecture and merge decisions myself.
 
+### Open source on npm
+
+- **[review-memory-mcp](https://github.com/iboruch/review-memory-mcp)** · [npm](https://www.npmjs.com/package/review-memory-mcp): MCP server that gives AI coding agents a searchable library of 46 bug patterns for code review. On a held-out eval it finds the right pattern **80% of the time vs 51% for a flat notes file**.
+  `claude mcp add review-memory -- npx -y review-memory-mcp`
+- **[portable-rate-limit](https://github.com/iboruch/portable-rate-limit)** · [npm](https://www.npmjs.com/package/portable-rate-limit): dependency-free Node.js token-bucket rate limiter with an atomic Redis store, tested in CI against node-redis and ioredis.
+
 > Most of my recent work lives in private company repositories, so GitHub's language stats don't show it. The numbers below come from my own commits there.
 
 ---
@@ -79,6 +85,7 @@ More detail in the [case studies on scriptiway.com](https://scriptiway.com/en/wo
 
 | Project | What it is | Stack |
 |---|---|---|
+| [review-memory-mcp](https://github.com/iboruch/review-memory-mcp) | MCP server: bug-pattern memory for code-review agents, with a held-out retrieval eval in CI | TypeScript, MCP SDK, BM25 |
 | [live-match-tracker](https://github.com/iboruch/live-match-tracker) | Real-time match tracker with admin flow and embeddable live-score widget | Next.js, Express, Socket.IO, MongoDB, Docker |
 | [portable-rate-limit](https://github.com/iboruch/portable-rate-limit) | Token-bucket rate limiter with in-memory and atomic Redis stores, tested on Node 18/20/22 | Node.js, Redis |
 | [dashboardy](https://github.com/iboruch/dashboardy) | Offline-capable productivity dashboard with OAuth integrations and PWA support | Angular, FastAPI, Docker |
