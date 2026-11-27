@@ -50,7 +50,7 @@ I build web and mobile products with TypeScript and own them end to end: problem
 
 A consumer app shipped on web, iOS and Android from one TypeScript monorepo, built through my company Scriptiway.
 
-- **989 commits · 197 merged pull requests · 72 active days** in about 3.5 months
+- **989 commits · 650+ merged pull requests · 72 active days** in about 3.5 months
 - **~596k lines added** (lockfiles excluded), plus ~14.5k lines of docs
 - Next.js web app and an Expo app taken from the first commit to regular App Store and Google Play releases
 - Streaming AI chat, push notifications, passkey sign-in, deferred deep links
