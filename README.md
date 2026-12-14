@@ -16,6 +16,7 @@ I build web and mobile products with TypeScript and own them end to end: problem
 
 - **[review-memory-mcp](https://github.com/iboruch/review-memory-mcp)** · [npm](https://www.npmjs.com/package/review-memory-mcp): MCP server that gives AI coding agents a searchable library of 46 bug patterns for code review. On a held-out eval it finds the right pattern **80% of the time vs 51% for a flat notes file**.
   `claude mcp add review-memory -- npx -y review-memory-mcp`
+- **[data-drift-mcp](https://github.com/iboruch/data-drift-mcp)** · [npm](https://www.npmjs.com/package/data-drift-mcp): MCP server that lets AI agents profile, query and sanity-check data files (CSV, Parquet, JSON) with DuckDB, read-only. Data contracts plus snapshot diffs catch **71% of held-out data faults vs 33% for schema and row-count checks**, with no false alarms on clean data.
 - **[portable-rate-limit](https://github.com/iboruch/portable-rate-limit)** · [npm](https://www.npmjs.com/package/portable-rate-limit): dependency-free Node.js token-bucket rate limiter with an atomic Redis store, tested in CI against node-redis and ioredis.
 
 > Most of my recent work lives in private company repositories, so GitHub's language stats don't show it. The numbers below come from my own commits there.
@@ -46,18 +47,22 @@ I build web and mobile products with TypeScript and own them end to end: problem
 
 ---
 
-### Recent work · private repository · Aug–Nov 2026
+### Recent work · private repositories · Aug 2026 – present
 
-A consumer app shipped on web, iOS and Android from one TypeScript monorepo, built through my company Scriptiway.
+A consumer app shipped on web, iOS and Android from one TypeScript monorepo, built through my company Scriptiway. I am the main engineer and own the main product repo, and three more products now run on the same platform.
 
-- **989 commits · 650+ merged pull requests · 72 active days** in about 3.5 months
-- **~596k lines added** (lockfiles excluded), plus ~14.5k lines of docs
+- **1,100+ commits · 650+ merged pull requests · 520+ tickets** since August 2026
+- **~1,280 test files and 75 database migrations**; ~596k lines added by mid-November (lockfiles excluded)
 - Next.js web app and an Expo app taken from the first commit to regular App Store and Google Play releases
-- Streaming AI chat, push notifications, passkey sign-in, deferred deep links
+- Streaming AI chat, push notifications, passkey sign-in, deferred deep links, rewarded video verified on the server
+- Stripe checkout with Apple Pay / Google Pay and 3-D Secure, an internal admin dashboard, and a B2B campaign engine with race-tested Postgres invariants
+- Security and reliability: auth-gate CVE fixes, Content Security Policy rollout, log redaction, production alarms and runbooks
+- New products on the same platform: a white-label rewards mini-app, a fitness-rewards app and multi-step subscription funnels
+- Design tokens shared by web and native, WCAG AA accessibility, seven languages, risky features shipped behind flags
 - Postgres + Prisma backend in a Turborepo + pnpm monorepo, CI on GitHub Actions, deploys on Vercel
 - Every change built and reviewed through my own agent pipeline, with Playwright journeys as release proof
 
-| Language | Lines I added | Share |
+| Language (Aug – mid-Nov) | Lines I added | Share |
 |---|---:|---:|
 | TypeScript (`.ts`, `.tsx`) | 535,438 | 94.7% |
 | SQL | 11,053 | 2.0% |
@@ -79,13 +84,15 @@ More detail in the [case studies on scriptiway.com](https://scriptiway.com/en/wo
 
 - **[Bloomelle](https://bloomelle.scriptiway.com/)**: digital atelier for handmade satin-ribbon flowers, with catalogue, bouquet configurator and quote requests
 - **[Muzyka na Życzenie](https://muzyka.scriptiway.com/)**: personalised song commissions, with brief, Stripe checkout and private order page
-- **Scriptiway for Writers**: novel and comics studio, in development
+- **[KOSMYKADA](https://kosmykada.scriptiway.com/)**: family quiz on the TV with phones as controllers, real-time, with live payments
+- **[Inkwright](https://inkwright.scriptiway.com/)**: platform for writing novels and lettering comics, with reading and a Creator plan
 
 ### Public projects
 
 | Project | What it is | Stack |
 |---|---|---|
 | [review-memory-mcp](https://github.com/iboruch/review-memory-mcp) | MCP server: bug-pattern memory for code-review agents, with a held-out retrieval eval in CI | TypeScript, MCP SDK, BM25 |
+| [data-drift-mcp](https://github.com/iboruch/data-drift-mcp) | MCP server: read-only data checks for AI agents, with contracts, snapshot diffs and a held-out eval | TypeScript, MCP SDK, DuckDB |
 | [live-match-tracker](https://github.com/iboruch/live-match-tracker) | Real-time match tracker with admin flow and embeddable live-score widget | Next.js, Express, Socket.IO, MongoDB, Docker |
 | [portable-rate-limit](https://github.com/iboruch/portable-rate-limit) | Token-bucket rate limiter with in-memory and atomic Redis stores, tested on Node 18/20/22 | Node.js, Redis |
 | [dashboardy](https://github.com/iboruch/dashboardy) | Offline-capable productivity dashboard with OAuth integrations and PWA support | Angular, FastAPI, Docker |
